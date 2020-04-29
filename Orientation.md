@@ -14,7 +14,7 @@ However, if the reference frame for placement is defined relative to the person 
 
 ![](https://www.picturepaste.ca/images/2020/04/29/umbrella2.jpg)
 
-Neither reference frame is incorrect, but they present inconsistent information on the object’s relationship to the world. In order to evaluate data effectively in a complex system, reference frames must be suited to the situation and the object of interest, especially as the number of moving variables increases. However, the rejection of a global reference frame in favor of these object-specific references, presents its own host of problems. Conflicting coordinate systems within a model is as overwhelming as it is unorganized. 
+Neither reference frame is incorrect, but they present inconsistent information on the object’s relationship to the world. In order to evaluate data effectively in a complex system, reference frames must be suited to the situation and the object of interest, especially as the number of moving variables increases. However, the rejection of a global reference frame in favor of these object-specific references presents its own host of problems. Conflicting coordinate systems within a model is as overwhelming as it is unorganized. 
 
 Euclid simplifies orientation calculations by managing conversions between the reference frames and the global coordinate system, offering users cohesion as well as coherence. Given the measurement between an object and its reference frame, Euclid is able to determine its orientation matrix and its inverse matrix. Together, those conversion matrices can be used to transition between the universal and the specific at will. 
 
@@ -30,7 +30,7 @@ All of Euclid’s orientation based code can be found at Euclid/src/main/java/us
 
 Changes in orientation around the z axis are known as changes in yaw, taking place in the xy plane with no consideration of height. This is the plane people are most familiar with, as it is the easiest to visualize and is introduced early in math education. A change in yaw does not negate an object’s three dimensional aspects, but indicates that the starting z value and ending z value are consistent. The yaw angle can be measured from any x or y axis within the reference frame.
 
-Under the interfaces folder (found by following the path described at the end of the introductory page) the classes Orientation2DReadOnly, Orientation2DBasics, and Orientation2D list and describe functions relevant to yaw observation and calculation. 
+Under the interfaces folder the classes Orientation2DReadOnly, Orientation2DBasics, and Orientation2D list and describe functions relevant to yaw observation and calculation. 
 
 This means that given a tuple for comparison, or after a transformation in space, Euclid automatically calculates yaw and when prompted can provide the rotation matrix as well as the inverse of that transformation matrix. 
 
@@ -48,4 +48,4 @@ The Orientation3D classes also contain several ways to test whether a recorded t
 
 
 
-The code is well documented by author Sylvain Bertrand, and you are encouraged to explore it. Over all, these classes act as a linear algebra calculator and were built to improve efficiency for projects involving movement through 2D and 3D space. 
+**The code is well documented by author Sylvain Bertrand, and you are encouraged to explore it. Over all, these classes act as a linear algebra calculator and were built to improve efficiency for projects involving movement through 2D and 3D space**. 
