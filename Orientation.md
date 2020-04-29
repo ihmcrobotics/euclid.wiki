@@ -48,4 +48,4 @@ The Orientation3D classes also contain several ways to test whether a recorded t
 
 
 
-**The code is well documented by author Sylvain Bertrand, and you are encouraged to explore it. Over all, these classes act as a linear algebra calculator and were built to improve efficiency for projects involving movement through 2D and 3D space**. 
+**The code is well documented by author Sylvain Bertrand, and you are encouraged to explore it. These classes act as a linear algebra calculator and were built to improve efficiency for projects involving movement through 2D and 3D space**. 
