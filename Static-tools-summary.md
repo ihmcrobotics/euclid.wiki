@@ -45,7 +45,8 @@ The general convention for Euclid is that geometries such as `Point3D` and `Caps
 ## Factories
 Factories classes provide a variety of implementations of different geometries. Principal features that these factories provide are:
    - the ability to create geometries that are linked to some data holder. This allows to wrap an object from a third party library and make it compatible with Euclid types and tools.
-   - the ability to wrap geometries and assign listeners for observing read write accesses.
+   - the ability to wrap geometries and assign listeners for observing read and write accesses.
+
 These tools are currently (April 2020) under development and are susceptible to change rapidly in the near future. Complete list:
    - `EuclidCoreFactories`: for the types defined in the main project, such as `Point3D`, `Vector3D`.
    - `EuclidFrameFactories`: for the types defined in the frame project, such as `FramePoint3D`, `FrameQuaternion`.
