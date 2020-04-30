@@ -43,9 +43,13 @@ The general convention for Euclid is that geometries such as `Point3D` and `Caps
 - `EuclidFrameShapeCollisionTools` extension of `EuclidShapeCollisionTools` to include the reference frame framework. When a combination of two frame shapes cannot be found, see `FrameGilbertJohnsonKerrthiCollisionDetector` or `FrameExpandingPolytopeAlgorithm`.
 
 ## Factories
-Factories classes provide a variety of implementations of different geometries. Principal feature that these factories provide is the ability to create geometries that are linked to some data holder. This allows to wrap an object from a third party library and make it compatible with Euclid types and tools. These tools are currently (April 2020) under development and are susceptible to change rapidly in the near future. Complete list:
+Factories classes provide a variety of implementations of different geometries. Principal features that these factories provide are:
+   - the ability to create geometries that are linked to some data holder. This allows to wrap an object from a third party library and make it compatible with Euclid types and tools.
+   - the ability to wrap geometries and assign listeners for observing read write accesses.
+These tools are currently (April 2020) under development and are susceptible to change rapidly in the near future. Complete list:
    - `EuclidCoreFactories`: for the types defined in the main project, such as `Point3D`, `Vector3D`.
    - `EuclidFrameFactories`: for the types defined in the frame project, such as `FramePoint3D`, `FrameQuaternion`.
+   - `EuclidGeometryFactories`: destined for the types defined in the geometry project, now limited to `BoundingBox2D` nad `BoundingBox3D`.
 
 # Tools less likely to be needed
 ## IO tools:
