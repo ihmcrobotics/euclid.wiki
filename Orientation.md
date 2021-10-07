@@ -1,4 +1,4 @@
-# **INTRODUCTION**
+# **Introduction**
 
 Orientation describes the geometric transformation of an object from one placement in space to another, often in the mathematical form of a matrix or quaternion. 
 
@@ -21,7 +21,7 @@ Neither reference frame is incorrect, but they present inconsistent information 
 ***
 
 
-## ORIENTATION IN EUCLID
+## Orientation in Euclid
 
 All of Euclid’s orientation based code can be found at Euclid/src/main/java/us/ihmc/euclid/orientation/interfaces.. 
 
